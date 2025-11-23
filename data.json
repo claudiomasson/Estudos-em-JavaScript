@@ -1,0 +1,380 @@
+[
+  {
+    "nome": "God Of War",
+    "imagem":"imagens/god_of_war.jpg",
+    "descricao": "Anos após sua vingança contra os deuses do Olimpo, Kratos agora vive como um homem no reino dos deuses e monstros nórdicos. É neste mundo severo e implacável que ele deve lutar para sobreviver e ensinar seu filho, Atreus, a fazer o mesmo.",
+    "data_criacao": "2018",
+    "link": "https://www.playstation.com/pt-br/games/god-of-war/",
+    "tags": [
+      "Ação ",
+      "Aventura ",
+      "PS4 ",
+      "Santa Monica Studio ",
+      "GOTY"
+    ]
+  },
+  {
+    "nome": "The Last Of Us",
+    "imagem": "imagens/the_last_of_us.jpg",
+    "descricao": "Em um mundo pós-apocalíptico, o sobrevivente Joel é contratado para contrabandear Ellie, uma garota de 14 anos, para fora de uma zona de quarentena. O que começa como um trabalho simples logo se torna uma jornada brutal e emocionante pelos Estados Unidos, onde eles devem confiar um no outro para sobreviver.",
+    "data_criacao": "2013",
+    "link": "https://www.playstation.com/pt-br/games/the-last-of-us-remastered/",
+    "tags": [
+      "Ação ",
+      "Aventura ",
+      "PS4 ",
+      "Naughty Dog ",
+      "GOTY"
+    ]
+  },
+  {
+    "nome": "Elden Ring",
+    "imagem": "imagens/elder_ring.jpg",
+    "descricao": "Vencedor do Jogo do Ano (GOTY) em 2022, aclamado por seu design de mundo aberto, dificuldade e vasto conteúdo.",
+    "data_criacao": "2022",
+    "link": "https://en.bandainamcoent.eu/elden-ring/elden-ring",
+    "tags": [
+      "RPG ",
+      "Mundo Aberto ",
+      "Soulslike ",
+      "GOTY ",
+      "FromSoftware"
+    ]
+  },
+  {
+    "nome": "It Takes Two",
+    "imagem": "imagens/it_takes_two.jpg",
+    "descricao": "Vencedor do Jogo do Ano em 2021, um jogo de aventura cooperativo obrigatório, focado na resolução de quebra-cabeças com dois jogadores.",
+    "data_criacao": "2021",
+    "link": "https://www.ea.com/games/it-takes-two",
+    "tags": [
+      "Cooperativo ",
+      "Plataforma ",
+      "Aventura ",
+      "Hazelight ",
+      "Narrativa "
+    ]
+  },
+  {
+    "nome": "Sekiro: Shadows Die Twice",
+    "imagem": "imagens/sekiro.jpg",
+    "descricao": "Jogaço do Ano de 2019, conhecido por seu sistema de combate focado em postura, ambientação no Japão feudal e alta dificuldade.",
+    "data_criacao": "2019",
+    "link": "https://www.sekirothegame.com/",
+    "tags": [
+      "Ação ",
+      "Soulslike ",
+      "Japão Feudal ",
+      "Combate ",
+      "GOTY"
+    ]
+  },
+  {
+    "nome": "Red Dead Redemption 2",
+    "imagem": "imagens/red_dead_redemption_2.jpg",
+    "descricao": "Vencedor de Melhor Narrativa e Melhor Trilha Sonora em 2018, um épico de mundo aberto com atenção incomparável aos detalhes.",
+    "data_criacao": "2018",
+    "link": "https://www.rockstargames.com/reddeadredemption2",
+    "tags": [
+      "Mundo Aberto ",
+      "Faroeste ",
+      "Narrativa ",
+      "Rockstar ",
+      "Aventura"
+    ]
+  },
+  {
+    "nome": "The Legend of Zelda: Breath of the Wild",
+    "imagem": "imagens/breath_of_the_wild.jpg",
+    "descricao": "Vencedor do Jogo do Ano em 2017, revolucionando a fórmula de jogos de mundo aberto com ênfase na liberdade e mecânicas de física.",
+    "data_criacao": "2017",
+    "link": "https://www.zelda.com/breath-of-the-wild/",
+    "tags": [
+      "Aventura ",
+      "Mundo Aberto ",
+      "Nintendo ",
+      "GOTY ",
+      "Exploração"
+    ]
+  },
+  {
+    "nome": "Overwatch",
+    "imagem": "imagens/overwatch.jpg",
+    "descricao": "Jogaço do Ano em 2016 e Melhor Multiplayer, um shooter baseado em classes que se tornou um fenômeno global de eSports.",
+    "data_criacao": "2016",
+    "link": "https://playoverwatch.com/",
+    "tags": [
+      "Multiplayer ",
+      "FPS ",
+      "eSports ",
+      "Blizzard ",
+      "Hero Shooter"
+    ]
+  },
+  {
+    "nome": "The Witcher 3: Wild Hunt",
+    "imagem": "imagens/witcher_3.jpg",
+    "descricao": "Jogaço do Ano em 2015, aclamado por sua vasta narrativa de RPG, personagens complexos e escolhas morais difíceis.",
+    "data_criacao": "2015",
+    "link": "https://thewitcher.com/",
+    "tags": [
+      "RPG ",
+      "Mundo Aberto ",
+      "Fantasia ",
+      "CD Projekt Red ",
+      "Narrativa"
+    ]
+  },
+  {
+    "nome": "Dragon Age: Inquisition",
+    "imagem": "imagens/dragon_age.jpg",
+    "descricao": "Vencedor do Jogo do Ano no primeiro The Game Awards em 2014, um RPG épico de fantasia com grande foco em gerenciamento de grupo.",
+    "data_criacao": "2014",
+    "link": "https://www.ea.com/games/dragon-age/dragon-age-inquisition",
+    "tags": [
+      "RPG ",
+      "Fantasia ",
+      "BioWare ",
+      "Aventura ",
+      "Escolhas"
+    ]
+  },
+  {
+    "nome": "Baldur's Gate 3",
+    "imagem": "imagens/baldurs_gate_3.jpg",
+    "descricao": "Vencedor de múltiplos prêmios, incluindo Jogo do Ano em 2023, estabelecendo um novo padrão para RPGs táticos baseados em D&D.",
+    "data_criacao": "2023",
+    "link": "https://baldursgate3.game/",
+    "tags": [
+      "RPG ",
+      "Tático ",
+      "Fantasia ",
+      "D&D ",
+      "Larian"
+    ]
+  },
+  {
+    "nome": "Hades",
+    "imagem": "imagens/hades.jpg",
+    "descricao": "Vencedor de Melhor Jogo de Ação e Melhor Jogo Indie em 2020, um roguelike com forte apelo narrativo e estilo de arte único.",
+    "data_criacao": "2020",
+    "link": "https://www.supergiantgames.com/games/hades/",
+    "tags": [
+      "Roguelike ",
+      "Indie ",
+      "Ação ",
+      "Mitologia Grega ",
+      "Supergiant"
+    ]
+  },
+  {
+    "nome": "Forza Horizon 5",
+    "imagem": "imagens/forza_horizon_5.jpg",
+    "descricao": "Vencedor de Melhor Jogo de Esportes/Corrida em 2021, elogiado por seus visuais impressionantes e vasto mapa do México.",
+    "data_criacao": "2021",
+    "link": "https://forzamotorsport.net/en-US/games/forza-horizon-5",
+    "tags": [
+      "Corrida ",
+      "Simulação ",
+      "Mundo Aberto ",
+      "Esportes ",
+      "Gráficos"
+    ]
+  },
+  {
+    "nome": "Death Stranding",
+    "imagem": "imagens/death_stranding.jpg",
+    "descricao": "Vencedor de Melhor Direção e Melhor Trilha Sonora em 2019, uma experiência de ação e exploração única da mente de Hideo Kojima.",
+    "data_criacao": "2019",
+    "link": "https://www.kojimaproductions.jp/",
+    "tags": [
+      "Ação ",
+      "Exploração ",
+      "Kojima ",
+      "Narrativa ",
+      "Ciência Ficção "
+    ]
+  },
+  {
+    "nome": "Marvel's Spider-Man",
+    "imagem": "imagens/spider_man.jpg",
+    "descricao": "Vencedor de Melhor Jogo de Ação/Aventura em 2018, destacando-se pela fluidez da movimentação e combate na cidade de Nova York.",
+    "data_criacao": "2018",
+    "link": "https://www.playstation.com/en-us/games/marvels-spider-man/",
+    "tags": [
+      "Ação ",
+      "Aventura ",
+      "Super-Herói ",
+      "PlayStation ",
+      "Mundo Aberto"
+    ]
+  },
+  {
+    "nome": "Horizon Zero Dawn",
+    "imagem": "imagens/horizon_zero_dawn.jpg",
+    "descricao": "Indicado a GOTY em 2017, aclamado por sua ambientação pós-apocalíptica única com máquinas animais e forte protagonista.",
+    "data_criacao": "2017",
+    "link": "https://www.playstation.com/en-us/games/horizon-zero-dawn/",
+    "tags": [
+      "Ação ",
+      "RPG ",
+      "Pós-Apocalíptico ",
+      "Aloy ",
+      "Ficção Científica"
+    ]
+  },
+  {
+    "nome": "Doom",
+    "imagem": "imagens/doom.jpg",
+    "descricao": "Vencedor de Melhor Jogo de Ação em 2016, aclamado por trazer de volta a jogabilidade frenética e 'push-forward combat' da série.",
+    "data_criacao": "2016",
+    "link": "https://bethesda.net/en/game/doom",
+    "tags": [
+      "FPS ",
+      "Ação ",
+      "Shooter ",
+      "Id Software ",
+      "Demônios"
+    ]
+  },
+  {
+    "nome": "Rocket League",
+    "imagem": "imagens/rocket_league.jpg",
+    "descricao": "Vencedor de Melhor Jogo Independente e Melhor Jogo de Esportes em 2015, combinando futebol e carros a jato em partidas rápidas.",
+    "data_criacao": "2015",
+    "link": "https://www.rocketleague.com/",
+    "tags": [
+      "Esportes ",
+      "Indie ",
+      "Multiplayer ",
+      "Carros ",
+      "Psyonix"
+    ]
+  },
+  {
+    "nome": "Shovel Knight",
+    "imagem": "imagens/shovel_knight.jpg",
+    "descricao": "Vencedor de Melhor Jogo Independente em 2014, um clássico de plataforma com estética retrô 8-bit e jogabilidade precisa.",
+    "data_criacao": "2014",
+    "link": "https://yachtclubgames.com/shovel-knight",
+    "tags": [
+      "Plataforma ",
+      "Indie ",
+      "Retrô ",
+      "Pixel Art ",
+      "Ação"
+    ]
+  },
+  {
+    "nome": "Resident Evil Village",
+    "imagem": "imagens/resident_evil_village.jpg",
+    "descricao": "Vencedor de Melhor Performance (Maggie Robertson como Lady Dimitrescu) em 2021, unindo terror e ação em uma nova perspectiva.",
+    "data_criacao": "2021",
+    "link": "https://www.residentevil.com/village/",
+    "tags": [
+      "Terror ",
+      "Sobrevivência ",
+      "Ação ",
+      "Capcom ",
+      "Primeira Pessoa"
+    ]
+  },
+  {
+    "nome": "Marvel's Guardians of the Galaxy",
+    "imagem": "imagens/guardians_of_the_galaxy.jpg",
+    "descricao": "Vencedor de Melhor Narrativa em 2021, surpreendendo a crítica com seu roteiro divertido e foco nas dinâmicas de equipe.",
+    "data_criacao": "2021",
+    "link": "https://gotgthegame.square-enix-games.com/",
+    "tags": [
+      "Aventura ",
+      "Ação ",
+      "Marvel ",
+      "Narrativa ",
+      "Eidos-Montréal"
+    ]
+  },
+  {
+    "nome": "Ratchet & Clank: Rift Apart",
+    "imagem": "imagens/ratchet_and_clank_rift_apart.jpg",
+    "descricao": "Vencedor de Melhor Direção de Arte em 2021, destacando o uso inovador da tecnologia SSD do PS5 para transições dimensionais instantâneas.",
+    "data_criacao": "2021",
+    "link": "https://www.playstation.com/en-us/games/ratchet-and-clank-rift-apart/",
+    "tags": [
+      "Plataforma ",
+      "Ação ",
+      "Exclusivo PS5 ",
+      "Direção de Arte ",
+      "Insomniac"
+    ]
+  },
+  {
+    "nome": "Psychonauts 2",
+    "imagem": "imagens/psychonauts_2.jpg",
+    "descricao": "Vencedor de Melhor Jogo de Ação/Aventura e Melhor Direção em 2021, um clássico de plataforma e exploração mental com humor de Tim Schafer.",
+    "data_criacao": "2021",
+    "link": "https://www.xbox.com/pt-BR/games/psychonauts-2",
+    "tags": [
+      "Plataforma ",
+      "Aventura ",
+      "Double Fine ",
+      "Narrativa ",
+      "Psicodelia"
+    ]
+  },
+  {
+    "nome": "Ghost of Tsushima",
+    "imagem": "imagens/ghost_of_tsushima.jpg",
+    "descricao": "Vencedor de Escolha do Jogador (Player's Voice) em 2020, aclamado por seu design visual e ambientação samurai no Japão feudal.",
+    "data_criacao": "2020",
+    "link": "https://www.playstation.com/en-us/games/ghost-of-tsushima/",
+    "tags": [
+      "Ação ",
+      "Samurai ",
+      "Mundo Aberto ",
+      "Japão Feudal ",
+      "Sucker Punch"
+    ]
+  },
+  {
+    "nome": "Cuphead",
+    "imagem": "imagens/cuphead.jpg",
+    "descricao": "Vencedor de Melhor Jogo Indie de Estreia em 2017, famoso por seu estilo de arte inspirado em desenhos animados dos anos 30 e alta dificuldade 'run and gun'.",
+    "data_criacao": "2017",
+    "link": "https://www.cupheadgame.com/",
+    "tags": [
+      "Plataforma ",
+      "Run and Gun ",
+      "Indie ",
+      "Anos 30 ",
+      "Dificuldade"
+    ]
+  },
+  {
+    "nome": "Inside",
+    "imagem": "imagens/inside.jpg",
+    "descricao": "Vencedor de Melhor Direção de Arte e Melhor Jogo Independente em 2016, um sucessor sombrio e atmosférico de Limbo.",
+    "data_criacao": "2016",
+    "link": "https://playdead.com/games/inside/",
+    "tags": [
+      "Plataforma ",
+      "Puzzle ",
+      "Indie ",
+      "Playdead ",
+      "Atmosfera"
+    ]
+  },
+  {
+    "nome": "Final Fantasy XVI",
+    "imagem": "imagens/final_fantasy_xvi.jpg",
+    "descricao": "Vencedor de Melhor RPG em 2023, marcando uma transição dramática para combates de ação mais dinâmicos e narrativa madura na franquia.",
+    "data_criacao": "2023",
+    "link": "https://na.finalfantasyxvi.com/",
+    "tags": [
+      "RPG ",
+      "Ação ",
+      "Fantasia ",
+      "Square Enix ",
+      "Clive"
+    ]
+  }
+]

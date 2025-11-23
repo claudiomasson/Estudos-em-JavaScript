@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap'); /* Novas fontes: Montserrat para títulos, Lato para corpo, Roboto adicionada */
+
+* {
+    box-sizing: border-box; /* Garante que padding e border não aumentem o tamanho total do elemento */
+    margin: 0; /* Reseta a margem para todos os elementos */
+    padding: 0; /* Reseta o padding para todos os elementos */
+}
+
+:root {
+    /* Paleta: Light Mode Moderno */
+    --primary-color: #8A4DFF;   /* Roxo vibrante para destaques */
+    --accent-color: #A577FF;    /* Tom mais claro de roxo para hovers */
+    --text-primary: #1A2035;    /* Azul escuro para texto principal */
+    --text-secondary: #5A6782;  /* Cinza azulado para texto secundário */
+    --bg-color-dark: #F4F7FC;   /* Fundo azul muito claro (quase branco) */
+    --bg-color-light: #FFFFFF;  /* Fundo branco para cards */
+}
+
+body {
+    background: linear-gradient(180deg, #F4F7FC 0%, #E8ECF7 100%); /* Fundo em degradê */
+    color: var(--text-primary); /* Cor do texto padrão */
+    font-family: "Lato", sans-serif; /* Fonte padrão para legibilidade */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Garante que o body ocupe pelo menos a altura total da tela */
+}
+
+header {
+    padding: 2rem 1rem; /* Espaçamento interno (2rem em cima/baixo, 1rem nos lados) */
+    display: flex; /* Habilita o layout flexbox */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    justify-content: space-around; /* Distribui os itens com espaço ao redor */
+    position: sticky; /* Mantém o cabeçalho fixo no topo ao rolar a página */
+    top: 0;
+    background: linear-gradient(180deg, #F4F7FC 0%, #E8ECF7 100%); /* Fundo em degradê */
+    backdrop-filter: blur(10px); /* Efeito de vidro fosco */
+    z-index: 10; /* Define a ordem de empilhamento para ficar sobre outros elementos */
+    border-bottom: 1px solid #e2e8f0; /* Adiciona uma borda inferior suave */
+    gap: 1rem; /* Espaçamento entre os elementos flex */
+}
+
+header h1 {
+    font-size: 3.0rem; /* Tamanho da fonte */
+    margin: 0; /* Remove a margem padrão */
+    font-family: "roboto", sans-serif; /* Nova fonte para o título */
+    font-weight: 700; /* Peso da fonte */
+    white-space: nowrap; /* Impede a quebra de linha do texto */ 
+    color: var(--text-primary); /* Cor do texto principal para contraste */
+}
+
+div input {
+    padding: 0.375rem 0.75rem; /* Espaçamento interno */
+    border-radius: 1rem; /* Arredonda as bordas */
+    border: 1px solid var(--bg-color-light); /* Define a borda */
+    background: var(--bg-color-light); /* Cor de fundo */ 
+    font-family: "Roboto", sans-serif; /* Alterado para Roboto */
+    font-size: 1.5rem; /* Tamanho da fonte */
+    transition: all 0.2s ease; /* Adiciona uma transição suave para todas as propriedades */
+    width: 30rem; /* Largura do input */
+    color: var(--text-primary); /* Cor do texto principal para contraste */
+    margin-right: .5rem; /* Margem à direita */    
+    box-shadow: 0 4px #DDE2EB; /* Sombra para efeito 3D sutil */
+}
+
+div input::placeholder {
+    font-size: 1.2rem; /* Tamanho da fonte do placeholder */
+    font-weight: 400;
+    color: var(--text-secondary); /* Cor do texto do placeholder */
+}
+
+div input:focus {
+    outline: none; /* Remove a borda de foco padrão */
+    border-color: var(--primary-color); /* Muda a cor da borda ao focar */
+    box-shadow: 0 0 10px var(--accent-color); /* Efeito de brilho (glow) ao focar */
+}
+
+#botao-busca {
+    padding: 1rem 2rem; /* Espaçamento interno */
+    border-radius: 1rem; /* Arredonda as bordas */
+    border: 1px solid var(--primary-color);
+    cursor: pointer; 
+    font-family: "Roboto", sans-serif; /* Alterado para Roboto */
+    font-weight: 700;
+    font-size: 1rem; /* Tamanho da fonte */
+    white-space: nowrap; /* Impede a quebra de linha do texto */
+    transition: all 0.2s ease;
+    background-color: transparent; /* Fundo transparente */
+    color: var(--primary-color); /* Cor de destaque roxa */
+    box-shadow: 0 4px #6236BF; /* Sombra para efeito 3D (tom mais escuro de roxo) */
+    position: relative; /* Necessário para o efeito de clique */
+}
+
+#botao-busca:hover {
+    background-color: var(--primary-color);
+    color: #FFFFFF; /* Texto branco no hover para contraste */
+    box-shadow: 0 4px 15px var(--primary-color); /* Mantém a sombra e adiciona brilho */
+}
+
+#botao-busca:active {
+    top: 4px; /* Move o botão para baixo */
+    box-shadow: 0 0 #6236BF; /* Remove a sombra, dando a impressão de pressionado */
+}
+
+main {
+    flex-grow: 1; /* Faz o main crescer para ocupar o espaço disponível */
+    max-width: 80rem; /* Largura máxima do conteúdo principal */
+    width: 100%;
+    margin: 0 auto; /* Centraliza o conteúdo principal horizontalmente */
+    font-family: "Roboto", sans-serif; /* Define Roboto para todo o conteúdo principal */
+    padding: 2rem 1rem; /* Adiciona padding para espaçamento */
+}
+
+article {
+    background: var(--bg-color-light); /* Fundo do card */
+    border-radius: 8px; /* Bordas levemente arredondadas */
+    padding: 2rem; /* Aumenta o espaçamento interno */
+    margin: 2rem 0 1.5rem 0; /* Margem superior, direita, inferior, esquerda */
+    box-shadow: 0 4px 8px rgba(26, 32, 53, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 4px solid transparent; /* Borda para efeito hover */
+    display: flex; /* Coloca a imagem e o conteúdo lado a lado */
+    align-items: center; /* Alinha verticalmente a imagem e o conteúdo */
+    gap: 1.5rem; /* Adiciona um espaço entre a imagem e o conteúdo */
+}
+article:hover {
+    transform: translateY(-5px); /* Efeito de elevação sutil */
+    box-shadow: 0 8px 20px rgba(26, 32, 53, 0.1);
+    cursor: pointer; /* Muda o cursor para uma mão */
+}
+
+article h2 {
+    font-family: "Roboto", sans-serif; /* Alterado para Roboto */
+    font-weight: 700;
+    font-size: 1.6rem; /* Tamanho da fonte */
+    border-bottom: none; /* Sem borda inferior */
+    padding-bottom: 0; /* Sem espaçamento interno inferior */
+    margin-bottom: 0.25rem; /* Margem inferior */
+    color: var(--primary-color); /* Cor do texto */
+}
+
+article p {
+    margin: 0.5rem 0; /* Margem superior e inferior */
+    line-height: 1.6; /* Altura da linha para melhor legibilidade */
+    font-size: 1rem; /* Tamanho da fonte */
+    margin-bottom: 0.5rem; /* Margem inferior */
+    color: var(--text-primary); /* Cor do texto */
+}
+
+article p strong {
+    color: var(--text-primary); /* Usa a mesma cor do parágrafo para um visual clean */
+    font-weight: 700; /* Aumenta o peso da fonte para dar destaque */
+}
+
+article a {
+    color: var(--primary-color); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado padrão */
+    font-weight: 200; /* Peso da fonte */
+}
+
+article a:hover {
+    color: var(--accent-color);
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+.footer {
+    /* position: absolute e bottom: 0 removidos */
+    width: 100%; /* Largura total */
+    color: var(--text-secondary); /* Cor do texto */
+    background-color: transparent; /* Fundo transparente para integrar com o body */
+    padding: 15px 20px; /* Espaçamento interno */
+    border-top: 1px solid #e2e8f0; /* Borda superior suave */
+    font-size: 0.8rem; /* Tamanho da fonte */
+}
+
+.footer-location {
+    color: #9aa0a6; /* Cor do texto */
+    margin-bottom: 10px; /* Margem inferior */
+}
+
+.footer-links {
+    list-style: none; /* Remove os marcadores da lista */
+    display: flex; /* Habilita o layout flexbox */
+    flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha */
+    justify-content: center; /* Centraliza os itens horizontalmente */
+    gap: 15px; /* Espaçamento entre os links */
+}
+
+.footer-links a {
+    color: var(--text-primary); /* Cor do link */
+    text-decoration: none; /* Remove o sublinhado */
+    transition: color 0.2s; /* Transição suave para a cor */
+}
+
+.footer-links a:hover {
+    color: var(--primary-color); /* Muda a cor do link ao passar o mouse */
+}
+
+@media (max-width: 768px) {
+    header { /* Estilos para telas com largura máxima de 768px */
+        flex-direction: column; /* Organiza os itens do cabeçalho em coluna */
+        padding: 1rem; /* Reduz o espaçamento interno */
+    }
+
+    header h1 { /* Estilos para o h1 no cabeçalho em telas menores */
+        text-align: center; /* Centraliza o texto */
+        margin-bottom: 1rem; /* Adiciona margem inferior */
+    }
+
+    div input { /* Estilos para o input em telas menores */
+        width: 90vw; /* Largura baseada na largura da viewport */
+        font-size: 1.2rem; /* Reduz o tamanho da fonte */
+    }
+
+    main { /* Estilos para o main em telas menores */
+        padding: 1rem; /* Adiciona espaçamento lateral */
+    }
+
+    article:hover { /* Estilos para o article em telas menores */
+        transform: none; /* Remove o efeito de escala ao passar o mouse */
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 { /* Estilos para o h1 em telas com largura máxima de 480px */
+        font-size: 1rem; /* Reduz ainda mais o tamanho da fonte */
+        max-width: 70%; /* Define uma largura máxima */
+        word-wrap: break-word; /* Permite a quebra de palavras longas */
+    }
+
+    div input, /* Estilos para o input e seu placeholder em telas muito pequenas */
+    div input::placeholder {
+        font-size: 1rem; /* Reduz o tamanho da fonte */
+    }
+
+    article h2 { /* Estilos para o h2 do article em telas muito pequenas */
+        font-size: 1.3rem; /* Reduz o tamanho da fonte */
+    }
+
+    div { /* Estilos para a div do cabeçalho em telas muito pequenas */
+        display: flex; /* Habilita flexbox */
+        align-items: center; /* Alinha itens ao centro */
+        justify-content: center; /* Centraliza itens */
+        flex-direction: column; /* Organiza em coluna */
+        gap: 0.5rem; /* Espaçamento entre os itens */
+    }
+
+    .footer { /* Estilos para o rodapé em telas muito pequenas */
+        display: none; /* Oculta o rodapé */
+    }
+
+    button { /* Estilos para o botão em telas muito pequenas */
+        margin-top: 1rem; /* Adiciona margem no topo */
+    }
+}

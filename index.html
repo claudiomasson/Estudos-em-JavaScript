@@ -1,0 +1,35 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jogos Vendedores do Game Award</title>
+</head>
+<body>
+  <header>
+    <h1>Jogos Ganhadores do Games Award</h1>
+    
+  </header>  
+  <main>
+    <h2> Digite o que você procura</h2>
+    <div class="search-container"> <input type="text" id="caixa-busca" placeholder="Digite o termo de busca">
+        <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+    </div>
+    <section id="cards-container" class="cards-container">
+      <!-- Os cards dos jogos serão inseridos aqui pelo JavaScript -->
+    </section>
+  </main>
+  <footer class="footer">
+   
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('caixa-busca').addEventListener('keypress', function(event) {
+      // Verifica se a tecla pressionada foi 'Enter'
+      if (event.key === 'Enter') {
+        iniciarBusca();
+      }
+    });
+  </script>
+</body>
+</html>
